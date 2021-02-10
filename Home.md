@@ -1,0 +1,1 @@
+A wiki do nosso projeto está localizada em: https://unbarqdsw2020-2.github.io/2020.2_G3_ProjetoHigia
